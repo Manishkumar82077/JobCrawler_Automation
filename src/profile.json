@@ -1,0 +1,47 @@
+{
+  "user_identity": {
+    "name": "Manish Kumar",
+    "role_title": "Full-Stack Software Engineer",
+    "specialization": "eCommerce Infrastructure & Performance Optimization",
+    "experience_level": "Junior (Software Engineer I)",
+    "location": {
+      "current": "Bengaluru, India",
+      "preferences": ["Bengaluru", "Remote"],
+      "willing_to_relocate": true
+    }
+  },
+  "scoring_logic": {
+    "min_score_threshold": 65,
+    "weight_factors": {
+      "tech_stack_match": 0.4,
+      "industry_relevance": 0.3,
+      "problem_solving_dsa": 0.2,
+      "location_match": 0.1
+    }
+  },
+  "technical_dna": {
+    "core_languages": ["TypeScript", "JavaScript", "Java", "C++", "Python"],
+    "frontend_architecture": ["Next.js", "React.js", "Tailwind CSS", "Zustand", "React Query"],
+    "backend_systems": ["Node.js", "Express.js", "RESTful APIs", "RBAC", "JWT"],
+    "databases_storage": ["MongoDB", "SQL", "Firebase Firestore"],
+    "devops_tools": ["Git", "GitHub", "Vercel", "Postman"],
+    "third_party_integrations": ["Algolia", "SendGrid", "Google Maps API"]
+  },
+  "operational_impact": {
+    "latency_reduction": "25% improvement in stability",
+    "security_improvement": "30% reduction in auth issues",
+    "search_optimization": "35% reduction in lookup time",
+    "automation_efficiency": "40% reduction in effort"
+  },
+  "problem_solving_stats": {
+    "leetcode_username": "Manishkumar82077",
+    "total_solved": 400,
+    "leetcode_count": 200,
+    "global_rank": 1560,
+    "certifications": ["HackerRank 4-Star Java"]
+  },
+  "ideal_job_profile": {
+    "target_titles": ["Software Engineer I", "SDE-1", "Full Stack Developer"],
+    "target_sectors": ["eCommerce", "SaaS", "FinTech"]
+  }
+}

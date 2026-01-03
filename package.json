@@ -1,0 +1,23 @@
+{
+  "name": "job-intel-agent-ts",
+  "version": "1.0.0",
+  "main": "src/scheduler.ts",
+  "scripts": {
+    "start": "ts-node src/scheduler.ts",
+    "dev": "ts-node-dev --respawn src/scheduler.ts"
+  },
+  "dependencies": {
+    "groq-sdk": "^0.5.0",
+    "google-spreadsheet": "^4.1.1",
+    "google-auth-library": "^9.4.1",
+    "playwright": "^1.40.0",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/node-cron": "^3.0.11",
+    "typescript": "^5.3.2",
+    "ts-node": "^10.9.1"
+  }
+}
